@@ -1,0 +1,27 @@
+# This file will be overwritten by the sync script with your installed extensions.
+# It serves as a good starting point.
+
+# General & Productivity
+eamodio.gitlens
+ms-vscode.editorconfig
+vscode-icons-team.vscode-icons
+aaron-bond.better-comments
+
+# Formatting & Linting
+esbenp.prettier-vscode
+dbaeumer.vscode-eslint
+
+# Web Development
+formulahendry.auto-rename-tag
+stylelint.vscode-stylelint
+
+# Language Support (Examples - add your own)
+ms-python.python
+golang.go
+hashicorp.terraform
+rust-lang.rust-analyzer
+ms-azuretools.vscode-docker
+
+# Snippets & Theming (Examples)
+pkief.material-icon-theme
+dracula-theme.theme-dracula

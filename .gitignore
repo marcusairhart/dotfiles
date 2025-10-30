@@ -1,0 +1,46 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# Backup files created by sync script
+*-backup/
+*.backup
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*~
+.*.swp
+
+# Editor-specific temporary files
+.vscode/
+.idea/
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
+
+# Local environment files
+.env
+.env.local
+.env.*.local
+
+# Node modules (if you add any scripts)
+node_modules/
+
+# Zed local state (if syncing, you may want to exclude some Zed files)
+# Uncomment if needed:
+# editors/zed/db/
+# editors/zed/logs/
+
+# Personal notes or TODO files you don't want to commit
+NOTES.md
+TODO.md
